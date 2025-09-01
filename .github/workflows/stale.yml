@@ -3,14 +3,14 @@
 
 name: "Close Stale Issues"
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
     - cron: "0 0 * * *"
 
 jobs:
   stale:
     if: github.repository_owner == 'ory'
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/stale@v4
         with:
